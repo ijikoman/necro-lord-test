@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="190" viewBox="0 0 88 190">
+<defs>
+ <linearGradient id="bone" x1="0" x2=".96" y1="0" y2=".2" gradientUnits="objectBoundingBox"><stop stop-color="#6e5873"/><stop offset=".32" stop-color="#c7bedb"/><stop offset=".55" stop-color="#fff0dd"/><stop offset=".74" stop-color="#9893b6"/><stop offset="1" stop-color="#48364e"/></linearGradient>
+ <linearGradient id="edge" x2="1" y2=".25"><stop stop-color="#c7bfdf"/><stop offset=".34" stop-color="#fff7df"/><stop offset=".48" stop-color="#f2dfd0"/><stop offset=".52" stop-color="#82738f"/><stop offset="1" stop-color="#382a52"/></linearGradient>
+ <linearGradient id="brass" x1="0" y1="0" x2=".75" y2="1"><stop stop-color="#f5ddb5"/><stop offset=".42" stop-color="#bc958f"/><stop offset=".67" stop-color="#806170"/><stop offset="1" stop-color="#3c304a"/></linearGradient>
+</defs>
+<!-- Layered funerary sword: bowed cutting edge, tooth-shaped ricasso, ossified wing guard, leather binding. -->
+<path d="M53 4 C53 29 54 53 54 75 L51 98 Q55 101 59 102 L53 106 L49 120 L43 128 L33 121 L27 107 L23 103 L29 100 C28 78 33 45 53 4Z" fill="url(#edge)" stroke="#211927" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M52 9 Q45 48 43 73 L40 99 L38 106 L33 101 Q31 78 36 62Z" fill="#faf1de"/>
+<path d="M51 18 Q45 58 44 82 L43 102 L48 111 L51 101 L48 99 Q53 69 51 18Z" fill="#655770"/>
+<path d="M52 22 L47 84 L45 104" fill="none" stroke="#a59fc0" stroke-width="1.8"/>
+<path d="M42 85 L45 111 L43 121 L38 113Z" fill="#7d6793"/><path d="M42 91 L42 112 L40 115" fill="none" stroke="#ddcadf" stroke-width="1.7"/>
+<path d="M36 122 L49 121 L47 164 L41 177 L36 163Z" fill="#4c3949" stroke="#201c27" stroke-width="3.5"/>
+<path d="M36 132 L48 128 M36 140 L48 136 M36 148 L47 144 M37 156 L46 151 M38 163 L47 158" fill="none" stroke="#c2a28f" stroke-width="3.1"/>
+<path d="M7 111 Q11 119 20 119 Q30 121 34 112 L41 106 L48 114 Q51 122 61 120 Q72 118 76 108 Q83 122 79 139 Q75 132 68 132 L54 132 L44 141 L39 141 L30 131 L20 130 Q11 130 5 138 Q2 127 7 111Z" fill="url(#brass)" stroke="#231c2a" stroke-width="3.8" stroke-linejoin="round"/>
+<path d="M8 117 Q13 125 23 124 Q32 124 38 114 M50 120 Q68 133 76 114" fill="none" stroke="#efdbc3" stroke-width="2.5"/>
+<path d="M33 124 L42 115 L50 124 L42 135Z" fill="#50445b" stroke="#e4c8ae" stroke-width="2"/>
+<path d="M37 123 L42 119 L46 124 L42 130Z" fill="#b993d8"/><path d="M39 123 L42 120 L43 123Z" fill="#fff0ff"/>
+<path d="M42 159 L49 165 L50 173 L42 186 L34 176 L33 167Z" fill="url(#bone)" stroke="#281e2d" stroke-width="3"/>
+<path d="M42 165 L46 170 L42 177 L38 171Z" fill="#98699e"/>
+</svg>

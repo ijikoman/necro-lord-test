@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="304" height="192" viewBox="0 0 304 192">
+<defs>
+ <linearGradient id="metal" x1="0" y1=".1" x2=".74" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#eee7ba"/><stop offset=".19" stop-color="#c4d5bd"/><stop offset=".37" stop-color="#758e94"/><stop offset=".53" stop-color="#526574"/><stop offset=".59" stop-color="#2d3448"/><stop offset=".84" stop-color="#627a81"/><stop offset="1" stop-color="#a8ccc2"/></linearGradient>
+ <linearGradient id="edge" x2=".72" y2="1"><stop stop-color="#fff4ce"/><stop offset=".42" stop-color="#eee9cf"/><stop offset=".56" stop-color="#a2c6c3"/><stop offset=".83" stop-color="#edf3d7"/><stop offset="1" stop-color="#c6d8c1"/></linearGradient>
+ <linearGradient id="brass" x2=".65" y2="1"><stop stop-color="#fff4be"/><stop offset=".32" stop-color="#bb9570"/><stop offset=".57" stop-color="#664745"/><stop offset=".78" stop-color="#d2a87e"/><stop offset="1" stop-color="#4b3e46"/></linearGradient>
+ <linearGradient id="spine" x2=".28" y2="1"><stop stop-color="#e4d6b2"/><stop offset=".29" stop-color="#b7aaa6"/><stop offset=".57" stop-color="#75627a"/><stop offset=".79" stop-color="#474b62"/><stop offset="1" stop-color="#2a3547"/></linearGradient>
+</defs>
+<!-- Offset counterweight and weathered short haft. No tether to a caster. -->
+<path d="M17 139 Q37 129 61 116 Q112 94 164 73 L185 82 172 92 Q113 110 75 127 L43 148 24 151 14 148Z" fill="#2c242f" stroke="#181925" stroke-width="4" stroke-linejoin="round"/>
+<path d="M26 137 Q77 107 146 84 L156 85 145 91 Q79 114 31 143Z" fill="#a08275"/>
+<path d="M128 85 L154 73 175 77 180 85 162 96 145 94Z" fill="url(#brass)" stroke="#443e47" stroke-width="2"/>
+<path d="M12 137 L29 128 42 130 54 139 44 152 23 159 12 151 8 144Z" fill="url(#spine)" stroke="#292430" stroke-width="3"/>
+<path d="M14 140 L27 132 35 135 24 141 22 149 16 147Z" fill="#e4cfaa"/>
+<path d="M56 120l10 9 6-4-10-9zm15-7 10 10 6-4-10-9zm16-7 9 10 6-4-10-9zm16-6 9 9 6-3-10-9z" fill="#92706c" stroke="#332d39" stroke-width="1.6"/>
+<!-- One continuous sickle edge, a high counter-spur, and a deep hooked negative space. -->
+<path d="M130 83 Q170 66 166 43 Q165 25 145 11 Q178 16 204 33 Q229 10 259 14 Q240 24 237 38 Q271 51 281 74 Q296 99 283 129 Q261 169 196 184 Q231 160 240 136 Q248 115 227 101 Q208 91 182 102 Q166 109 149 122 Q153 107 163 97 L145 100Z" fill="url(#metal)" stroke="#232a37" stroke-width="4.6" stroke-linejoin="round"/>
+<path d="M149 13 Q179 23 193 41 L207 52 Q197 32 216 27 237 19 248 18 Q232 30 230 43 Q255 49 273 70 Q254 59 242 60 Q217 64 200 80 L185 88 Q207 61 184 47 Q169 28 149 13Z" fill="#415064"/>
+<path d="M246 57 Q278 64 284 92 Q282 82 268 76 Q239 67 213 87 Q230 62 246 57Z" fill="#789095"/>
+<path d="M280 76 Q298 100 280 133 Q258 172 196 184 Q240 159 252 136 Q270 114 272 101 L266 111 269 98 Q270 87 265 83Z" fill="url(#edge)"/>
+<path d="M259 118 Q254 150 213 175 Q244 151 247 130 L247 120Z" fill="#95b7ac"/>
+<path d="M216 92 Q242 88 254 104 Q259 114 253 127 Q251 109 232 101 L214 100 199 106Z" fill="#ced2b7"/>
+<path d="M236 76 Q246 73 253 74 M238 80 Q244 77 249 78 M265 112 L270 103 M260 126 L267 115" stroke="#455768" stroke-width="2" fill="none"/>
+<path d="M156 69 Q176 66 186 54 L199 53 210 61 209 75 195 86 183 93 170 94 158 101 144 94Z" fill="url(#brass)" stroke="#322c34" stroke-width="3.4"/>
+<path d="M170 76 L184 63 195 60 201 65 195 76 180 83 163 89Z" fill="#364555" stroke="#54494e" stroke-width="2"/>
+<path d="M174 75 L184 66 193 64 187 73 178 77Z" fill="#c0deca"/><circle cx="157" cy="91" r="3.2" fill="#eacaa1"/><circle cx="202" cy="66" r="2" fill="#ffedb8"/>
+<path d="M183 91 Q193 88 208 84 M210 82 L217 78 M152 83 L159 79" stroke="#e2c59e" fill="none" stroke-width="2"/>
+</svg>
