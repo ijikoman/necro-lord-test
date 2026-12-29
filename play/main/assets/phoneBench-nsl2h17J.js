@@ -1,4 +1,4 @@
-import{_ as e,a as t,b as n,c as r,f as i,g as a,h as o,i as s,l as c,m as l,n as u,o as d,p as f,r as p,s as m,t as h,v as g,x as _,y as v}from"./index-DW898A7i.js";var y=_(g(),1),b={boards:[`敵60・死霊30`,`敵120・死霊60`,`敵200・死霊100`,`敵320・死霊200`,`21階の混戦`,`暴走中`,`敵200・死霊100（最後にもう一度）`],again:`（最後にもう一度）`,againShort:`
+import{_ as e,a as t,b as n,c as r,f as i,g as a,h as o,i as s,l as c,m as l,n as u,o as d,p as f,r as p,s as m,t as h,v as g,x as _,y as v}from"./index-BPiejeWx.js";var y=_(g(),1),b={boards:[`敵60・死霊30`,`敵120・死霊60`,`敵200・死霊100`,`敵320・死霊200`,`21階の混戦`,`暴走中`,`敵200・死霊100（最後にもう一度）`],again:`（最後にもう一度）`,againShort:`
 （もう一度）`,build:{prod:`本番用ビルド`,dev:`開発サーバー`},device:{screen:`画面`,density:`画素密度`,refresh:`画面の更新`,maxTexture:`最大テクスチャ`,cores:`論理コア`,memory:`メモリ`,model:`端末`,options:`指定`,optionsValue:(e,t)=>[e===null?``:`省略の段を${e}に固定`,t?`21階と暴走だけ（各40秒）`:``].filter(Boolean).join(`・`),screenValue:(e,t,n,r)=>`${e}×${t}（端末 ${n}×${r}）`,hz:e=>`約${e}回/秒`,gb:e=>`約${e}GB以上`,unknown:`不明`,none:`取得できない`,noGl:`なし（Canvas描画）`},result:{done:`全部測れました`,aborted:`途中でやめました`,crashed:e=>`途中で終了（「${e}」の最中）`,title:e=>`NECRO LORD 実機の測定結果 ― ${e}`,head:[`盤面`,`毎秒の
 描画回数
 中央/下位`,`コマms
